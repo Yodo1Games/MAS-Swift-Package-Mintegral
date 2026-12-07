@@ -15,7 +15,7 @@ let package = Package(
         .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package.git", exact: "13.6.4"),
         .package(url: "https://github.com/googleads/swift-package-manager-google-mobile-ads.git", exact: "13.11.0"),
         .package(url: "https://github.com/Mintegral-official/MintegralAdSDK-Swift-Package.git", exact: "8.1.7"),
-        .package(url: "https://github.com/Yodo1Games/MAS-Swift-Package-Core.git", exact: "5.0.0-beta.5"),
+        .package(url: "https://github.com/Yodo1Games/MAS-Swift-Package-Core.git", exact: "5.0.0-beta.6"),
     ],
     targets: [
         // ==================== Yodo1MasMediationMintegral ====================
@@ -31,8 +31,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "Yodo1MasMediationMintegral",
-            url: "https://mas-artifacts.yodo1.com/5.0.0-beta.5/iOS/Pre/spm/Yodo1MasMediationMintegral/Yodo1MasMediationMintegral-5.0.0-beta.5.zip",
-            checksum: "9b3a38d7916d2f0c7f338e253c080d6fc604e296bc10efd6da7d94663def69b9"
+            url: "https://mas-artifacts.yodo1.com/5.0.0-beta.6/iOS/Pre/spm/Yodo1MasMediationMintegral/Yodo1MasMediationMintegral-5.0.0-beta.6.zip",
+            checksum: "8ac441c4a8569f4765d93f7f3c922a9a5342eeade023583f009a33ba1a4809d8"
         ),
         // ==================== Yodo1MasMediationMintegral-AppLovinMediationMintegralAdapter ====================
         .target(
@@ -46,7 +46,7 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AppLovinMediationMintegralAdapter",
-            url: "https://mas-artifacts.yodo1.com/5.0.0-beta.5/iOS/Pre/spm/Yodo1MasMediationMintegral/AppLovinMediationMintegralAdapter-5.0.0-beta.5.zip",
+            url: "https://mas-artifacts.yodo1.com/5.0.0-beta.6/iOS/Pre/spm/Yodo1MasMediationMintegral/AppLovinMediationMintegralAdapter-5.0.0-beta.6.zip",
             checksum: "9ead13fad14e345b12b7f1f2379dbd7124b1b6f8e95a76302848a5462ed2ad4b"
         ),
         // ==================== Yodo1MasMediationMintegral-MintegralAdapter ====================
@@ -61,7 +61,7 @@ let package = Package(
         ),
         .binaryTarget(
             name: "MintegralAdapter",
-            url: "https://mas-artifacts.yodo1.com/5.0.0-beta.5/iOS/Pre/spm/Yodo1MasMediationMintegral/MintegralAdapter-5.0.0-beta.5.zip",
+            url: "https://mas-artifacts.yodo1.com/5.0.0-beta.6/iOS/Pre/spm/Yodo1MasMediationMintegral/MintegralAdapter-5.0.0-beta.6.zip",
             checksum: "72c2aac587cc8adbc3106b9160ff7dbae2422553be3d45cfd5584e14307d1b2b"
         ),
     ]
